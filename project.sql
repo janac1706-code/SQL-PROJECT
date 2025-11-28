@@ -36,4 +36,6 @@ select * from buyers where buyer_purchased = 'Lignite';
 
 select buyer_name, buyer_invoice_Id, buyer_purchased from Buyers where Total_amount > 15000;
 
+select * from Buyers where branch_name in ('Chennai', 'Salem');
 
+select * from Buyers where branch_name not in ('Chennai', 'Salem');
